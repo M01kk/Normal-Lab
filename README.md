@@ -9,7 +9,3 @@ An interactive Persian-language web tool for exploring the normal distribution: 
 [🚀 Live Demo](https://m01kk.github.io/Normal-Lab/)
 
 </div>
-
-## Built With
-
-HTML · CSS · JavaScript · Chart.js · jStat
