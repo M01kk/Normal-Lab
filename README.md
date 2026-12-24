@@ -10,16 +10,6 @@ An interactive Persian-language web tool for exploring the normal distribution: 
 
 </div>
 
----
-
-## ✨ Features
-
-- 🧮 Calculates PDF, CDF, complement probability and Z-score
-- 📊 Draws a dynamic chart with shaded probability areas
-- 🖱️ Lets you pick a point by clicking on the chart
-- 🌙 Includes light and dark themes
-- 🌐 Offers a Persian (RTL) interface
-
-## 🛠️ Built With
+## Built With
 
 HTML · CSS · JavaScript · Chart.js · jStat
